@@ -1,0 +1,130 @@
+/* @charset "ISO-8859-1";
+
+body {
+	width: 100%;
+}
+
+body, h1, h2, h3, h4, h5, h6, p, a, ul, ol, li, input, textarea, button
+	{
+	font-family: 'Poppins', sans-serif;
+	font-size: 15px;
+}
+
+.navbar {
+	background-color: blue;
+}
+
+.item_container {
+	border: 3px solid cyan;
+	margin: 10px;
+	border-radius: 20px;
+	height: 500px;
+	background: transparent;
+	box-shadow: inset -2px -2px 2px rgba(255, 255, 255, .2), inset 2px 5px
+		15px rgba(0, 0, 0, .5);
+	text-align: center;
+}
+
+.allItem_container {
+	border: 5px solid red;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center; Horizontally center images
+	align-items: flex-start;
+	margin: 5px;
+
+	Align images to the top
+}
+
+.item_images {
+	width: 100%;
+	max-width: 180px;
+	max-height: 200px;
+	object-fit: cover;
+	margin: 10px;
+}
+
+.itemdata_container {
+	padding: 0px;
+	border: 3px solid black;
+	height: auto;
+}
+
+.btn_group {
+	height: 45px;
+	border: 3px solid green;
+}
+
+#addtocartbtn {
+	height: 38px;
+}
+
+.image_container {
+	border: 3px solid orange;
+	overflow: hidden;
+	width: 220px;
+	height: 200px;
+	object-fit: cover;
+	border-radius: 20px;
+}
+
+.itemdata {
+	width: auto;
+	height: auto;
+	color: black;
+}
+
+#no-results-message {
+	color: blue;
+}
+
+.itemdata_container input[type="file"] {
+	margin: auto; not working
+	width: 195px;
+}
+
+.itemdata_container input[type="text"] {
+       
+       width: 100px;
+        }
+
+.footer {
+	position: fixed;
+	bottom: 0;
+	width: 100%;
+	background-color: #f5f5f5; Choose your desired background color
+	padding: 10px 0; Adjust padding as needed
+	text-align: center;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+	-webkit-appearance: none;
+}
+
+.input-group-text {
+	cursor: pointer;
+}
+
+.input-group-text:hover {
+	background-color: rgba(0, 0, 0, 0.1);
+}
+
+.float-card {
+	position: absolute;
+	z-index: 1000;
+	top: 80px;
+	right: 180px;
+	width: 300px;
+}
+.float-card {
+	width: 300px;
+	border: 3px solid red;
+	margin: auto;
+}
+
+.item_form {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center; Horizontally center images
+	align-items: flex-start;
+} */

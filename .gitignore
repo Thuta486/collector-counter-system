@@ -1,0 +1,9 @@
+# Eclipse
+.settings/
+
+# compiled output
+bin/
+build/
+
+# server runtime
+Servers/
